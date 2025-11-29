@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.example</groupId>
-    <artifactId>kafka-spring-cloud-stream</artifactId>
+    <artifactId>sensor-analytics</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>kafka-spring-cloud-stream</name>
-    <description>kafka-spring-cloud-stream</description>
+    <name>sensor-analytics</name>
+    <description>Real-time Sensor Analytics with Kafka</description>
     <url/>
     <licenses>
         <license/>
